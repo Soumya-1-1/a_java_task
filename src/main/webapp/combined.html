@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Combined Servlet Demo</title>
+</head>
+<body>
+<h2>Combined Servlet (doGet + doPost)</h2>
+
+<!-- GET request: clicking this link calls doGet() -->
+<p><a href="CombinedServlet">Click here to send a GET request</a></p>
+
+<hr/>
+
+<!-- POST request: submitting this form calls doPost() -->
+<form method="post" action="CombinedServlet">
+    Your Name: <input type="text" name="name" /><br/><br/>
+    <input type="submit" value="Send POST Request" />
+</form>
+</body>
+</html>
